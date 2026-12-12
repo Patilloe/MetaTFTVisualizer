@@ -8,73 +8,9 @@
  "tables": {
   "builds": [],
   "builds_partiels": [],
-  "item_lift": [
-   {
-    "key": [
-     "DA_GargoyleStoneplate"
-    ],
-    "label": "Gargoyle Stoneplate",
-    "n": 40,
-    "share": 0.41237113402061853,
-    "avg_place": 4.175,
-    "sd": 1.986,
-    "win": 0.1,
-    "top2": 0.225,
-    "top4": 0.575,
-    "top4_ci": [
-     0.4219,
-     0.7149
-    ],
-    "d_avg": -0.402,
-    "d_avg_ci": [
-     -1.136,
-     0.331
-    ],
-    "d_top4": 0.0698,
-    "d_win": 0.0381,
-    "shrunk_avg": 4.347,
-    "score": -0.23,
-    "d_avg_pess": 0.0,
-    "impact": 0.0948,
-    "z": -1.08,
-    "p": 0.28231,
-    "significant": false
-   }
-  ],
+  "item_lift": [],
   "paires": [],
-  "items_craftable": [
-   {
-    "key": [
-     "DA_GargoyleStoneplate-1"
-    ],
-    "label": "Gargoyle Stoneplate",
-    "n": 40,
-    "share": 0.41237113402061853,
-    "avg_place": 4.175,
-    "sd": 1.986,
-    "win": 0.1,
-    "top2": 0.225,
-    "top4": 0.575,
-    "top4_ci": [
-     0.4219,
-     0.7149
-    ],
-    "d_avg": -0.402,
-    "d_avg_ci": [
-     -1.136,
-     0.331
-    ],
-    "d_top4": 0.0698,
-    "d_win": 0.0381,
-    "shrunk_avg": 4.347,
-    "score": -0.23,
-    "d_avg_pess": 0.0,
-    "impact": 0.0948,
-    "z": -1.08,
-    "p": 0.28231,
-    "significant": false
-   }
-  ],
+  "items_craftable": [],
   "items_emblem": [],
   "items_artifact": [],
   "items_radiant": [],
@@ -84,125 +20,94 @@
      "DA_18_Lillia 2*"
     ],
     "label": "Lillia 2*",
-    "n": 99,
-    "share": 1.0206185567010309,
-    "avg_place": 4.596,
-    "sd": 1.989,
-    "win": 0.0606,
-    "top2": 0.1515,
-    "top4": 0.4949,
+    "n": 81,
+    "share": 1.0125,
+    "avg_place": 4.617,
+    "sd": 1.96,
+    "win": 0.0617,
+    "top2": 0.1481,
+    "top4": 0.4691,
     "top4_ci": [
-     0.3985,
-     0.5918
+     0.3643,
+     0.5767
     ],
-    "d_avg": 0.019,
+    "d_avg": 0.017,
     "d_avg_ci": [
-     -0.541,
-     0.578
+     -0.589,
+     0.624
     ],
-    "d_top4": -0.0102,
-    "d_win": -0.0012,
-    "shrunk_avg": 4.592,
-    "score": 0.014,
+    "d_top4": -0.0059,
+    "d_win": -0.0008,
+    "shrunk_avg": 4.613,
+    "score": 0.013,
     "d_avg_pess": 0.0,
-    "impact": -0.0146,
-    "z": 0.07,
-    "p": 0.94791,
+    "impact": -0.0128,
+    "z": 0.06,
+    "p": 0.95545,
     "significant": false
    }
   ],
   "unites_flex": [
    {
     "key": [
-     "DA_Leona19"
-    ],
-    "label": "Leona",
-    "n": 50,
-    "share": 0.5154639175257731,
-    "avg_place": 4.26,
-    "sd": 1.798,
-    "win": 0.06,
-    "top2": 0.2,
-    "top4": 0.54,
-    "top4_ci": [
-     0.404,
-     0.6703
-    ],
-    "d_avg": -0.317,
-    "d_avg_ci": [
-     -0.956,
-     0.321
-    ],
-    "d_top4": 0.0348,
-    "d_win": -0.0019,
-    "shrunk_avg": 4.379,
-    "score": -0.198,
-    "d_avg_pess": 0.0,
-    "impact": 0.1022,
-    "z": -0.97,
-    "p": 0.32988,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_Kaisa19"
-    ],
-    "label": "Kaisa",
-    "n": 48,
-    "share": 0.4948453608247423,
-    "avg_place": 4.354,
-    "sd": 1.831,
-    "win": 0.0625,
-    "top2": 0.1458,
-    "top4": 0.5417,
-    "top4_ci": [
-     0.4029,
-     0.6742
-    ],
-    "d_avg": -0.223,
-    "d_avg_ci": [
-     -0.877,
-     0.431
-    ],
-    "d_top4": 0.0365,
-    "d_win": 0.0006,
-    "shrunk_avg": 4.44,
-    "score": -0.137,
-    "d_avg_pess": 0.0,
-    "impact": 0.068,
-    "z": -0.67,
-    "p": 0.50353,
-    "significant": false
-   },
-   {
-    "key": [
      "DA_Evelynn19"
     ],
     "label": "Evelynn",
-    "n": 51,
-    "share": 0.5257731958762887,
-    "avg_place": 4.392,
-    "sd": 1.961,
-    "win": 0.098,
-    "top2": 0.1765,
-    "top4": 0.4902,
+    "n": 46,
+    "share": 0.575,
+    "avg_place": 4.326,
+    "sd": 1.842,
+    "win": 0.1087,
+    "top2": 0.1522,
+    "top4": 0.5,
     "top4_ci": [
-     0.3586,
-     0.6232
+     0.3612,
+     0.6388
     ],
-    "d_avg": -0.185,
+    "d_avg": -0.274,
     "d_avg_ci": [
-     -0.855,
-     0.485
+     -0.959,
+     0.411
     ],
-    "d_top4": -0.015,
-    "d_win": 0.0362,
-    "shrunk_avg": 4.461,
-    "score": -0.117,
+    "d_top4": 0.025,
+    "d_win": 0.0462,
+    "shrunk_avg": 4.434,
+    "score": -0.166,
     "d_avg_pess": 0.0,
-    "impact": 0.0613,
-    "z": -0.54,
-    "p": 0.58801,
+    "impact": 0.0953,
+    "z": -0.78,
+    "p": 0.43308,
+    "significant": false
+   },
+   {
+    "key": [
+     "DA_Leona19"
+    ],
+    "label": "Leona",
+    "n": 43,
+    "share": 0.5375,
+    "avg_place": 4.349,
+    "sd": 1.79,
+    "win": 0.0698,
+    "top2": 0.186,
+    "top4": 0.4884,
+    "top4_ci": [
+     0.3462,
+     0.6325
+    ],
+    "d_avg": -0.251,
+    "d_avg_ci": [
+     -0.938,
+     0.436
+    ],
+    "d_top4": 0.0134,
+    "d_win": 0.0073,
+    "shrunk_avg": 4.452,
+    "score": -0.148,
+    "d_avg_pess": 0.0,
+    "impact": 0.0795,
+    "z": -0.72,
+    "p": 0.47358,
     "significant": false
    },
    {
@@ -210,30 +115,30 @@
      "DA_Gragas19"
     ],
     "label": "Gragas",
-    "n": 59,
-    "share": 0.6082474226804123,
-    "avg_place": 4.61,
-    "sd": 2.009,
-    "win": 0.0508,
-    "top2": 0.1525,
-    "top4": 0.4915,
+    "n": 46,
+    "share": 0.575,
+    "avg_place": 4.5,
+    "sd": 1.908,
+    "win": 0.0652,
+    "top2": 0.1304,
+    "top4": 0.5,
     "top4_ci": [
-     0.3684,
-     0.6157
+     0.3612,
+     0.6388
     ],
-    "d_avg": 0.033,
+    "d_avg": -0.1,
     "d_avg_ci": [
-     -0.617,
-     0.682
+     -0.8,
+     0.6
     ],
-    "d_top4": -0.0136,
-    "d_win": -0.011,
-    "shrunk_avg": 4.599,
-    "score": 0.022,
+    "d_top4": 0.025,
+    "d_win": 0.0027,
+    "shrunk_avg": 4.539,
+    "score": -0.061,
     "d_avg_pess": 0.0,
-    "impact": -0.0132,
-    "z": 0.1,
-    "p": 0.92103,
+    "impact": 0.0348,
+    "z": -0.28,
+    "p": 0.77941,
     "significant": false
    },
    {
@@ -241,30 +146,30 @@
      "DA_Neeko19"
     ],
     "label": "Neeko",
-    "n": 61,
-    "share": 0.6288659793814433,
-    "avg_place": 4.951,
-    "sd": 1.945,
-    "win": 0.0492,
-    "top2": 0.0984,
-    "top4": 0.4098,
+    "n": 54,
+    "share": 0.675,
+    "avg_place": 4.833,
+    "sd": 1.893,
+    "win": 0.0556,
+    "top2": 0.0926,
+    "top4": 0.4259,
     "top4_ci": [
-     0.2954,
-     0.535
+     0.3033,
+     0.5584
     ],
-    "d_avg": 0.374,
+    "d_avg": 0.233,
     "d_avg_ci": [
-     -0.257,
-     1.004
+     -0.43,
+     0.897
     ],
-    "d_top4": -0.0953,
-    "d_win": -0.0127,
-    "shrunk_avg": 4.828,
-    "score": 0.25,
+    "d_top4": -0.0491,
+    "d_win": -0.0069,
+    "shrunk_avg": 4.75,
+    "score": 0.15,
     "d_avg_pess": 0.0,
-    "impact": -0.1574,
-    "z": 1.16,
-    "p": 0.24555,
+    "impact": -0.1013,
+    "z": 0.69,
+    "p": 0.49079,
     "significant": false
    }
   ],
@@ -274,43 +179,43 @@
      "DA_Bodyguard19_1"
     ],
     "label": "Bodyguard",
-    "n": 66,
-    "share": 0.6804123711340206,
-    "avg_place": 4.636,
-    "sd": 1.99,
-    "win": 0.0758,
-    "top2": 0.1515,
-    "top4": 0.4848,
+    "n": 55,
+    "share": 0.6875,
+    "avg_place": 4.727,
+    "sd": 1.892,
+    "win": 0.0727,
+    "top2": 0.1273,
+    "top4": 0.4182,
     "top4_ci": [
-     0.3685,
-     0.6029
+     0.2974,
+     0.5497
     ],
-    "d_avg": 0.059,
+    "d_avg": 0.127,
     "d_avg_ci": [
-     -0.565,
-     0.683
+     -0.533,
+     0.787
     ],
-    "d_top4": -0.0203,
-    "d_win": 0.0139,
-    "shrunk_avg": 4.618,
-    "score": 0.041,
+    "d_top4": -0.0568,
+    "d_win": 0.0102,
+    "shrunk_avg": 4.682,
+    "score": 0.082,
     "d_avg_pess": 0.0,
-    "impact": -0.0276,
-    "z": 0.19,
-    "p": 0.8529,
+    "impact": -0.0566,
+    "z": 0.38,
+    "p": 0.70548,
     "significant": false
    }
   ]
  },
  "meta": {
-  "games": 97,
-  "share_of_meta": 0.003325790303778372,
-  "avg_place": 4.577,
-  "win": 0.0619,
-  "top4": 0.5052,
+  "games": 80,
+  "share_of_meta": 0.003280167288531715,
+  "avg_place": 4.6,
+  "win": 0.0625,
+  "top4": 0.475,
   "top4_ci": [
-   0.4074,
-   0.6025
+   0.3692,
+   0.583
   ],
   "prior_games": 30
  }
