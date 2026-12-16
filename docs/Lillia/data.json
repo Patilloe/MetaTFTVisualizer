@@ -13,115 +13,51 @@
   "items_craftable": [],
   "items_emblem": [],
   "items_artifact": [],
-  "items_radiant": [],
   "etoiles": [
    {
     "key": [
      "DA_18_Lillia 2*"
     ],
     "label": "Lillia 2*",
-    "n": 68,
-    "share": 1.0149253731343284,
-    "avg_place": 4.882,
-    "sd": 1.937,
-    "win": 0.0147,
-    "top2": 0.1324,
-    "top4": 0.3971,
+    "n": 57,
+    "share": 1.0178571428571428,
+    "avg_place": 4.895,
+    "sd": 1.962,
+    "win": 0.0175,
+    "top2": 0.1404,
+    "top4": 0.4035,
     "top4_ci": [
-     0.2893,
-     0.5158
+     0.2862,
+     0.533
     ],
-    "d_avg": 0.017,
+    "d_avg": 0.02,
     "d_avg_ci": [
-     -0.638,
-     0.672
+     -0.706,
+     0.745
     ],
-    "d_top4": -0.0059,
-    "d_win": -0.0002,
-    "shrunk_avg": 4.877,
-    "score": 0.012,
+    "d_top4": -0.0072,
+    "d_win": -0.0003,
+    "shrunk_avg": 4.888,
+    "score": 0.013,
     "d_avg_pess": 0.0,
-    "impact": -0.0117,
+    "impact": -0.0132,
     "z": 0.05,
-    "p": 0.96019,
+    "p": 0.95749,
     "significant": false
    }
   ],
-  "unites_flex": [
-   {
-    "key": [
-     "DA_Gragas19"
-    ],
-    "label": "Gragas",
-    "n": 41,
-    "share": 0.6119402985074627,
-    "avg_place": 4.707,
-    "sd": 1.877,
-    "win": 0.0244,
-    "top2": 0.0976,
-    "top4": 0.4634,
-    "top4_ci": [
-     0.3206,
-     0.6125
-    ],
-    "d_avg": -0.158,
-    "d_avg_ci": [
-     -0.898,
-     0.582
-    ],
-    "d_top4": 0.0604,
-    "d_win": 0.0095,
-    "shrunk_avg": 4.774,
-    "score": -0.091,
-    "d_avg_pess": 0.0,
-    "impact": 0.056,
-    "z": -0.42,
-    "p": 0.67485,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_Neeko19"
-    ],
-    "label": "Neeko",
-    "n": 44,
-    "share": 0.6567164179104478,
-    "avg_place": 5.136,
-    "sd": 1.878,
-    "win": 0.0227,
-    "top2": 0.0682,
-    "top4": 0.3636,
-    "top4_ci": [
-     0.2378,
-     0.5113
-    ],
-    "d_avg": 0.271,
-    "d_avg_ci": [
-     -0.454,
-     0.995
-    ],
-    "d_top4": -0.0393,
-    "d_win": 0.0078,
-    "shrunk_avg": 5.027,
-    "score": 0.161,
-    "d_avg_pess": 0.0,
-    "impact": -0.1057,
-    "z": 0.73,
-    "p": 0.46407,
-    "significant": false
-   }
-  ],
+  "unites_flex": [],
   "traits_flex": []
  },
  "meta": {
-  "games": 67,
-  "share_of_meta": 0.003800987122028706,
-  "avg_place": 4.866,
-  "win": 0.0149,
-  "top4": 0.403,
+  "games": 56,
+  "share_of_meta": 0.003743565746373421,
+  "avg_place": 4.875,
+  "win": 0.0179,
+  "top4": 0.4107,
   "top4_ci": [
-   0.2939,
-   0.5226
+   0.2917,
+   0.5412
   ],
   "prior_games": 30
  }
