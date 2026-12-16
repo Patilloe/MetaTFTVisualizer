@@ -14,61 +14,30 @@
      "DA_GargoyleStoneplate"
     ],
     "label": "Gargoyle Stoneplate",
-    "n": 89,
-    "share": 0.712,
-    "avg_place": 4.067,
-    "sd": 1.675,
-    "win": 0.0562,
-    "top2": 0.1573,
-    "top4": 0.6292,
+    "n": 74,
+    "share": 0.6981132075471698,
+    "avg_place": 4.041,
+    "sd": 1.656,
+    "win": 0.0541,
+    "top2": 0.1622,
+    "top4": 0.6351,
     "top4_ci": [
-     0.5255,
-     0.7223
+     0.5213,
+     0.7356
     ],
-    "d_avg": -0.029,
+    "d_avg": 0.003,
     "d_avg_ci": [
-     -0.486,
-     0.429
+     -0.491,
+     0.497
     ],
-    "d_top4": 0.0132,
-    "d_win": -0.0078,
-    "shrunk_avg": 4.075,
-    "score": -0.021,
+    "d_top4": 0.0031,
+    "d_win": -0.012,
+    "shrunk_avg": 4.04,
+    "score": 0.002,
     "d_avg_pess": 0.0,
-    "impact": 0.0152,
-    "z": -0.12,
-    "p": 0.90253,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_SpiritVisage"
-    ],
-    "label": "Spirit Visage",
-    "n": 46,
-    "share": 0.368,
-    "avg_place": 4.37,
-    "sd": 1.711,
-    "win": 0.0435,
-    "top2": 0.1087,
-    "top4": 0.5435,
-    "top4_ci": [
-     0.4018,
-     0.6785
-    ],
-    "d_avg": 0.274,
-    "d_avg_ci": [
-     -0.303,
-     0.85
-    ],
-    "d_top4": -0.0725,
-    "d_win": -0.0205,
-    "shrunk_avg": 4.262,
-    "score": 0.166,
-    "d_avg_pess": 0.0,
-    "impact": -0.0609,
-    "z": 0.93,
-    "p": 0.35266,
+    "impact": -0.0014,
+    "z": 0.01,
+    "p": 0.99112,
     "significant": false
    },
    {
@@ -76,30 +45,30 @@
      "DA_WarmogsArmor"
     ],
     "label": "Warmogs Armor",
-    "n": 49,
-    "share": 0.392,
-    "avg_place": 4.367,
-    "sd": 1.535,
-    "win": 0.0204,
-    "top2": 0.0816,
-    "top4": 0.551,
+    "n": 42,
+    "share": 0.39622641509433965,
+    "avg_place": 4.238,
+    "sd": 1.509,
+    "win": 0.0238,
+    "top2": 0.0952,
+    "top4": 0.5952,
     "top4_ci": [
-     0.4131,
-     0.6815
+     0.4449,
+     0.7296
     ],
-    "d_avg": 0.271,
+    "d_avg": 0.2,
     "d_avg_ci": [
-     -0.251,
-     0.794
+     -0.356,
+     0.757
     ],
-    "d_top4": -0.065,
-    "d_win": -0.0436,
-    "shrunk_avg": 4.264,
-    "score": 0.168,
+    "d_top4": -0.0368,
+    "d_win": -0.0422,
+    "shrunk_avg": 4.155,
+    "score": 0.117,
     "d_avg_pess": 0.0,
-    "impact": -0.066,
-    "z": 1.02,
-    "p": 0.3086,
+    "impact": -0.0463,
+    "z": 0.71,
+    "p": 0.48066,
     "significant": false
    }
   ],
@@ -110,61 +79,30 @@
      "DA_GargoyleStoneplate-1"
     ],
     "label": "Gargoyle Stoneplate",
-    "n": 89,
-    "share": 0.712,
-    "avg_place": 4.067,
-    "sd": 1.675,
-    "win": 0.0562,
-    "top2": 0.1573,
-    "top4": 0.6292,
+    "n": 74,
+    "share": 0.6981132075471698,
+    "avg_place": 4.041,
+    "sd": 1.656,
+    "win": 0.0541,
+    "top2": 0.1622,
+    "top4": 0.6351,
     "top4_ci": [
-     0.5255,
-     0.7223
+     0.5213,
+     0.7356
     ],
-    "d_avg": -0.029,
+    "d_avg": 0.003,
     "d_avg_ci": [
-     -0.486,
-     0.429
+     -0.491,
+     0.497
     ],
-    "d_top4": 0.0132,
-    "d_win": -0.0078,
-    "shrunk_avg": 4.075,
-    "score": -0.021,
+    "d_top4": 0.0031,
+    "d_win": -0.012,
+    "shrunk_avg": 4.04,
+    "score": 0.002,
     "d_avg_pess": 0.0,
-    "impact": 0.0152,
-    "z": -0.12,
-    "p": 0.90253,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_SpiritVisage-1"
-    ],
-    "label": "Spirit Visage",
-    "n": 46,
-    "share": 0.368,
-    "avg_place": 4.37,
-    "sd": 1.711,
-    "win": 0.0435,
-    "top2": 0.1087,
-    "top4": 0.5435,
-    "top4_ci": [
-     0.4018,
-     0.6785
-    ],
-    "d_avg": 0.274,
-    "d_avg_ci": [
-     -0.303,
-     0.85
-    ],
-    "d_top4": -0.0725,
-    "d_win": -0.0205,
-    "shrunk_avg": 4.262,
-    "score": 0.166,
-    "d_avg_pess": 0.0,
-    "impact": -0.0609,
-    "z": 0.93,
-    "p": 0.35266,
+    "impact": -0.0014,
+    "z": 0.01,
+    "p": 0.99112,
     "significant": false
    },
    {
@@ -172,30 +110,30 @@
      "DA_WarmogsArmor-1"
     ],
     "label": "Warmogs Armor",
-    "n": 49,
-    "share": 0.392,
-    "avg_place": 4.367,
-    "sd": 1.535,
-    "win": 0.0204,
-    "top2": 0.0816,
-    "top4": 0.551,
+    "n": 42,
+    "share": 0.39622641509433965,
+    "avg_place": 4.238,
+    "sd": 1.509,
+    "win": 0.0238,
+    "top2": 0.0952,
+    "top4": 0.5952,
     "top4_ci": [
-     0.4131,
-     0.6815
+     0.4449,
+     0.7296
     ],
-    "d_avg": 0.271,
+    "d_avg": 0.2,
     "d_avg_ci": [
-     -0.251,
-     0.794
+     -0.356,
+     0.757
     ],
-    "d_top4": -0.065,
-    "d_win": -0.0436,
-    "shrunk_avg": 4.264,
-    "score": 0.168,
+    "d_top4": -0.0368,
+    "d_win": -0.0422,
+    "shrunk_avg": 4.155,
+    "score": 0.117,
     "d_avg_pess": 0.0,
-    "impact": -0.066,
-    "z": 1.02,
-    "p": 0.3086,
+    "impact": -0.0463,
+    "z": 0.71,
+    "p": 0.48066,
     "significant": false
    }
   ],
@@ -208,109 +146,77 @@
      "DA_Amumu18 2*"
     ],
     "label": "Amumu18 2*",
-    "n": 128,
-    "share": 1.024,
-    "avg_place": 4.094,
-    "sd": 1.679,
-    "win": 0.0625,
-    "top2": 0.1484,
-    "top4": 0.6172,
+    "n": 109,
+    "share": 1.028301886792453,
+    "avg_place": 4.037,
+    "sd": 1.659,
+    "win": 0.0642,
+    "top2": 0.156,
+    "top4": 0.633,
     "top4_ci": [
-     0.5307,
-     0.6968
+     0.5395,
+     0.7175
     ],
-    "d_avg": -0.002,
+    "d_avg": -0.001,
     "d_avg_ci": [
-     -0.418,
-     0.413
+     -0.447,
+     0.445
     ],
-    "d_top4": 0.0012,
-    "d_win": -0.0015,
-    "shrunk_avg": 4.094,
-    "score": -0.002,
+    "d_top4": 0.001,
+    "d_win": -0.0018,
+    "shrunk_avg": 4.037,
+    "score": -0.001,
     "d_avg_pess": 0.0,
-    "impact": 0.0019,
-    "z": -0.01,
-    "p": 0.99154,
+    "impact": 0.0008,
+    "z": -0.0,
+    "p": 0.99636,
     "significant": false
    }
   ],
-  "unites_flex": [
-   {
-    "key": [
-     "DA_Ekko19"
-    ],
-    "label": "Ekko",
-    "n": 43,
-    "share": 0.344,
-    "avg_place": 4.442,
-    "sd": 1.419,
-    "win": 0.0233,
-    "top2": 0.0465,
-    "top4": 0.5116,
-    "top4_ci": [
-     0.3675,
-     0.6538
-    ],
-    "d_avg": 0.346,
-    "d_avg_ci": [
-     -0.172,
-     0.864
-    ],
-    "d_top4": -0.1044,
-    "d_win": -0.0407,
-    "shrunk_avg": 4.3,
-    "score": 0.204,
-    "d_avg_pess": 0.0,
-    "impact": -0.0701,
-    "z": 1.31,
-    "p": 0.19052,
-    "significant": false
-   }
-  ],
+  "unites_flex": [],
   "traits_flex": [
    {
     "key": [
      "DA_Heartsteel19_1"
     ],
     "label": "Heartsteel",
-    "n": 61,
-    "share": 0.488,
-    "avg_place": 3.984,
-    "sd": 1.664,
-    "win": 0.082,
-    "top2": 0.1639,
-    "top4": 0.623,
+    "n": 48,
+    "share": 0.4528301886792453,
+    "avg_place": 3.875,
+    "sd": 1.589,
+    "win": 0.0833,
+    "top2": 0.1667,
+    "top4": 0.6667,
     "top4_ci": [
-     0.4975,
-     0.7339
+     0.5254,
+     0.7832
     ],
-    "d_avg": -0.112,
+    "d_avg": -0.163,
     "d_avg_ci": [
-     -0.625,
-     0.4
+     -0.714,
+     0.389
     ],
-    "d_top4": 0.007,
-    "d_win": 0.018,
-    "shrunk_avg": 4.021,
-    "score": -0.075,
+    "d_top4": 0.0346,
+    "d_win": 0.0173,
+    "shrunk_avg": 3.938,
+    "score": -0.1,
     "d_avg_pess": 0.0,
-    "impact": 0.0368,
-    "z": -0.43,
-    "p": 0.66733,
+    "impact": 0.0453,
+    "z": -0.58,
+    "p": 0.56293,
     "significant": false
    }
   ]
  },
  "meta": {
-  "games": 125,
-  "share_of_meta": 0.0083561735410121,
-  "avg_place": 4.096,
-  "win": 0.064,
-  "top4": 0.616,
+  "games": 106,
+  "share_of_meta": 0.008263818507835035,
+  "avg_place": 4.038,
+  "win": 0.066,
+  "top4": 0.6321,
   "top4_ci": [
-   0.5285,
-   0.6966
+   0.5372,
+   0.7178
   ],
   "prior_games": 30
  }
