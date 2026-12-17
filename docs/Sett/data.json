@@ -10,8 +10,8 @@
   "builds_partiels": [],
   "item_lift": [],
   "paires": [],
-  "items_craftable": [],
   "items_artifact": [],
+  "items_craftable": [],
   "items_emblem": [],
   "items_radiant": [],
   "etoiles": [
@@ -20,202 +20,45 @@
      "DA_18_Sett 2*"
     ],
     "label": "Sett 2*",
-    "n": 75,
-    "share": 1.0135135135135136,
-    "avg_place": 4.467,
-    "sd": 2.002,
-    "win": 0.0667,
-    "top2": 0.1867,
-    "top4": 0.5467,
+    "n": 58,
+    "share": 1.0,
+    "avg_place": 4.431,
+    "sd": 1.922,
+    "win": 0.0517,
+    "top2": 0.1897,
+    "top4": 0.5517,
     "top4_ci": [
-     0.4345,
-     0.6543
+     0.4245,
+     0.6725
     ],
-    "d_avg": 0.021,
+    "d_avg": 0.0,
     "d_avg_ci": [
-     -0.623,
-     0.665
+     -0.699,
+     0.699
     ],
-    "d_top4": -0.0074,
-    "d_win": -0.0009,
-    "shrunk_avg": 4.461,
-    "score": 0.015,
+    "d_top4": 0.0,
+    "d_win": 0.0,
+    "shrunk_avg": 4.431,
+    "score": -0.0,
     "d_avg_pess": 0.0,
-    "impact": -0.015,
-    "z": 0.06,
-    "p": 0.94971,
+    "impact": 0.0,
+    "z": 0.0,
+    "p": 1.0,
     "significant": false
    }
   ],
-  "unites_flex": [
-   {
-    "key": [
-     "DA_Alune19"
-    ],
-    "label": "Alune",
-    "n": 49,
-    "share": 0.6621621621621622,
-    "avg_place": 4.306,
-    "sd": 1.798,
-    "win": 0.0408,
-    "top2": 0.1837,
-    "top4": 0.5918,
-    "top4_ci": [
-     0.4525,
-     0.7178
-    ],
-    "d_avg": -0.14,
-    "d_avg_ci": [
-     -0.82,
-     0.54
-    ],
-    "d_top4": 0.0378,
-    "d_win": -0.0268,
-    "shrunk_avg": 4.359,
-    "score": -0.087,
-    "d_avg_pess": 0.0,
-    "impact": 0.0574,
-    "z": -0.4,
-    "p": 0.68703,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_KSante19"
-    ],
-    "label": "K Sante",
-    "n": 47,
-    "share": 0.6351351351351351,
-    "avg_place": 4.468,
-    "sd": 1.977,
-    "win": 0.0638,
-    "top2": 0.1915,
-    "top4": 0.5532,
-    "top4_ci": [
-     0.4125,
-     0.6859
-    ],
-    "d_avg": 0.022,
-    "d_avg_ci": [
-     -0.705,
-     0.749
-    ],
-    "d_top4": -0.0009,
-    "d_win": -0.0037,
-    "shrunk_avg": 4.459,
-    "score": 0.014,
-    "d_avg_pess": 0.0,
-    "impact": -0.0086,
-    "z": 0.06,
-    "p": 0.95241,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_Ezreal19"
-    ],
-    "label": "Ezreal",
-    "n": 49,
-    "share": 0.6621621621621622,
-    "avg_place": 4.531,
-    "sd": 1.928,
-    "win": 0.0408,
-    "top2": 0.1837,
-    "top4": 0.5306,
-    "top4_ci": [
-     0.3938,
-     0.663
-    ],
-    "d_avg": 0.085,
-    "d_avg_ci": [
-     -0.623,
-     0.792
-    ],
-    "d_top4": -0.0234,
-    "d_win": -0.0268,
-    "shrunk_avg": 4.498,
-    "score": 0.053,
-    "d_avg_pess": 0.0,
-    "impact": -0.0348,
-    "z": 0.23,
-    "p": 0.8146,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_Kayn19"
-    ],
-    "label": "Kayn",
-    "n": 46,
-    "share": 0.6216216216216216,
-    "avg_place": 4.609,
-    "sd": 1.871,
-    "win": 0.0435,
-    "top2": 0.1522,
-    "top4": 0.5217,
-    "top4_ci": [
-     0.3814,
-     0.6588
-    ],
-    "d_avg": 0.163,
-    "d_avg_ci": [
-     -0.545,
-     0.871
-    ],
-    "d_top4": -0.0323,
-    "d_win": -0.0241,
-    "shrunk_avg": 4.544,
-    "score": 0.099,
-    "d_avg_pess": 0.0,
-    "impact": -0.0612,
-    "z": 0.45,
-    "p": 0.65238,
-    "significant": false
-   }
-  ],
-  "traits_flex": [
-   {
-    "key": [
-     "DA_Frontman19_1"
-    ],
-    "label": "Frontman",
-    "n": 41,
-    "share": 0.5540540540540541,
-    "avg_place": 4.415,
-    "sd": 2.164,
-    "win": 0.122,
-    "top2": 0.2195,
-    "top4": 0.5366,
-    "top4_ci": [
-     0.3875,
-     0.6794
-    ],
-    "d_avg": -0.031,
-    "d_avg_ci": [
-     -0.836,
-     0.774
-    ],
-    "d_top4": -0.0175,
-    "d_win": 0.0544,
-    "shrunk_avg": 4.428,
-    "score": -0.018,
-    "d_avg_pess": 0.0,
-    "impact": 0.01,
-    "z": -0.08,
-    "p": 0.93923,
-    "significant": false
-   }
-  ]
+  "unites_flex": [],
+  "traits_flex": []
  },
  "meta": {
-  "games": 74,
-  "share_of_meta": 0.0057690808450923834,
-  "avg_place": 4.446,
-  "win": 0.0676,
-  "top4": 0.5541,
+  "games": 58,
+  "share_of_meta": 0.005535935859501765,
+  "avg_place": 4.431,
+  "win": 0.0517,
+  "top4": 0.5517,
   "top4_ci": [
-   0.4409,
-   0.6618
+   0.4245,
+   0.6725
   ],
   "prior_games": 30
  }
