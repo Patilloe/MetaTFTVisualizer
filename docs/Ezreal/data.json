@@ -5,155 +5,17 @@
  "set": "18-pbe",
  "set_label": "Set 18 - Enchanted Wilds (PBE)",
  "warnings": [],
- "tables": {
-  "builds": [],
-  "builds_partiels": [],
-  "item_lift": [],
-  "paires": [],
-  "items_craftable": [],
-  "items_artifact": [],
-  "items_emblem": [],
-  "items_radiant": [],
-  "etoiles": [
-   {
-    "key": [
-     "DA_18_Ezreal 2*"
-    ],
-    "label": "Ezreal 2*",
-    "n": 64,
-    "share": 1.0,
-    "avg_place": 4.984,
-    "sd": 1.85,
-    "win": 0.0625,
-    "top2": 0.1094,
-    "top4": 0.375,
-    "top4_ci": [
-     0.2667,
-     0.4975
-    ],
-    "d_avg": 0.0,
-    "d_avg_ci": [
-     -0.641,
-     0.641
-    ],
-    "d_top4": 0.0,
-    "d_win": 0.0,
-    "shrunk_avg": 4.984,
-    "score": 0.0,
-    "d_avg_pess": 0.0,
-    "impact": -0.0,
-    "z": 0.0,
-    "p": 1.0,
-    "significant": false
-   }
-  ],
-  "unites_flex": [
-   {
-    "key": [
-     "DA_KSante19"
-    ],
-    "label": "K Sante",
-    "n": 54,
-    "share": 0.84375,
-    "avg_place": 4.87,
-    "sd": 1.796,
-    "win": 0.0741,
-    "top2": 0.0926,
-    "top4": 0.4074,
-    "top4_ci": [
-     0.2868,
-     0.5403
-    ],
-    "d_avg": -0.114,
-    "d_avg_ci": [
-     -0.773,
-     0.545
-    ],
-    "d_top4": 0.0324,
-    "d_win": 0.0116,
-    "shrunk_avg": 4.911,
-    "score": -0.073,
-    "d_avg_pess": 0.0,
-    "impact": 0.0618,
-    "z": -0.34,
-    "p": 0.73469,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_Kayn19"
-    ],
-    "label": "Kayn",
-    "n": 46,
-    "share": 0.71875,
-    "avg_place": 5.043,
-    "sd": 1.829,
-    "win": 0.0652,
-    "top2": 0.087,
-    "top4": 0.3696,
-    "top4_ci": [
-     0.2452,
-     0.514
-    ],
-    "d_avg": 0.059,
-    "d_avg_ci": [
-     -0.637,
-     0.755
-    ],
-    "d_top4": -0.0054,
-    "d_win": 0.0027,
-    "shrunk_avg": 5.02,
-    "score": 0.036,
-    "d_avg_pess": 0.0,
-    "impact": -0.0257,
-    "z": 0.17,
-    "p": 0.86786,
-    "significant": false
-   },
-   {
-    "key": [
-     "DA_Sett19"
-    ],
-    "label": "Sett",
-    "n": 51,
-    "share": 0.796875,
-    "avg_place": 5.118,
-    "sd": 1.676,
-    "win": 0.0392,
-    "top2": 0.0588,
-    "top4": 0.3725,
-    "top4_ci": [
-     0.2532,
-     0.5098
-    ],
-    "d_avg": 0.133,
-    "d_avg_ci": [
-     -0.513,
-     0.779
-    ],
-    "d_top4": -0.0025,
-    "d_win": -0.0233,
-    "shrunk_avg": 5.068,
-    "score": 0.084,
-    "d_avg_pess": 0.0,
-    "impact": -0.0669,
-    "z": 0.4,
-    "p": 0.68585,
-    "significant": false
-   }
-  ],
-  "traits_flex": []
- },
+ "tables": {},
  "meta": {
-  "games": 64,
-  "share_of_meta": 0.006108618879450224,
-  "avg_place": 4.984,
-  "win": 0.0625,
-  "top4": 0.375,
+  "games": 11,
+  "share_of_meta": 0.007874015748031496,
+  "avg_place": 5.182,
+  "win": 0.0,
+  "top4": 0.4545,
   "top4_ci": [
-   0.2667,
-   0.4975
-  ],
-  "prior_games": 30
- }
+   0.2127,
+   0.7199
+  ]
+ },
+ "error": "echantillon insuffisant (11 parties)"
 }

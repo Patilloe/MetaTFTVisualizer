@@ -5,125 +5,17 @@
  "set": "18-pbe",
  "set_label": "Set 18 - Enchanted Wilds (PBE)",
  "warnings": [],
- "tables": {
-  "builds": [],
-  "builds_partiels": [],
-  "item_lift": [
-   {
-    "key": [
-     "DA_GargoyleStoneplate"
-    ],
-    "label": "Gargoyle Stoneplate",
-    "n": 61,
-    "share": 0.7093023255813954,
-    "avg_place": 4.197,
-    "sd": 1.706,
-    "win": 0.0492,
-    "top2": 0.1475,
-    "top4": 0.5902,
-    "top4_ci": [
-     0.465,
-     0.7046
-    ],
-    "d_avg": 0.115,
-    "d_avg_ci": [
-     -0.445,
-     0.675
-    ],
-    "d_top4": -0.0261,
-    "d_win": -0.0206,
-    "shrunk_avg": 4.159,
-    "score": 0.077,
-    "d_avg_pess": 0.0,
-    "impact": -0.0548,
-    "z": 0.4,
-    "p": 0.68642,
-    "significant": false
-   }
-  ],
-  "paires": [],
-  "items_craftable": [
-   {
-    "key": [
-     "DA_GargoyleStoneplate-1"
-    ],
-    "label": "Gargoyle Stoneplate",
-    "n": 61,
-    "share": 0.7093023255813954,
-    "avg_place": 4.197,
-    "sd": 1.706,
-    "win": 0.0492,
-    "top2": 0.1475,
-    "top4": 0.5902,
-    "top4_ci": [
-     0.465,
-     0.7046
-    ],
-    "d_avg": 0.115,
-    "d_avg_ci": [
-     -0.445,
-     0.675
-    ],
-    "d_top4": -0.0261,
-    "d_win": -0.0206,
-    "shrunk_avg": 4.159,
-    "score": 0.077,
-    "d_avg_pess": 0.0,
-    "impact": -0.0548,
-    "z": 0.4,
-    "p": 0.68642,
-    "significant": false
-   }
-  ],
-  "items_artifact": [],
-  "items_emblem": [],
-  "items_radiant": [],
-  "etoiles": [
-   {
-    "key": [
-     "DA_Amumu18 2*"
-    ],
-    "label": "Amumu18 2*",
-    "n": 87,
-    "share": 1.0116279069767442,
-    "avg_place": 4.08,
-    "sd": 1.697,
-    "win": 0.069,
-    "top2": 0.1609,
-    "top4": 0.6207,
-    "top4_ci": [
-     0.5157,
-     0.7155
-    ],
-    "d_avg": -0.001,
-    "d_avg_ci": [
-     -0.508,
-     0.506
-    ],
-    "d_top4": 0.0044,
-    "d_win": -0.0008,
-    "shrunk_avg": 4.081,
-    "score": -0.001,
-    "d_avg_pess": 0.0,
-    "impact": 0.0007,
-    "z": -0.0,
-    "p": 0.99711,
-    "significant": false
-   }
-  ],
-  "unites_flex": [],
-  "traits_flex": []
- },
+ "tables": {},
  "meta": {
-  "games": 86,
-  "share_of_meta": 0.008208456619261239,
-  "avg_place": 4.081,
-  "win": 0.0698,
-  "top4": 0.6163,
+  "games": 11,
+  "share_of_meta": 0.007874015748031496,
+  "avg_place": 2.636,
+  "win": 0.1818,
+  "top4": 0.9091,
   "top4_ci": [
-   0.5106,
-   0.712
-  ],
-  "prior_games": 30
- }
+   0.6226,
+   0.9838
+  ]
+ },
+ "error": "echantillon insuffisant (11 parties)"
 }

@@ -5,61 +5,17 @@
  "set": "18-pbe",
  "set_label": "Set 18 - Enchanted Wilds (PBE)",
  "warnings": [],
- "tables": {
-  "builds": [],
-  "builds_partiels": [],
-  "item_lift": [],
-  "paires": [],
-  "items_artifact": [],
-  "items_craftable": [],
-  "items_emblem": [],
-  "items_radiant": [],
-  "etoiles": [
-   {
-    "key": [
-     "DA_18_Sett 2*"
-    ],
-    "label": "Sett 2*",
-    "n": 58,
-    "share": 1.0,
-    "avg_place": 4.431,
-    "sd": 1.922,
-    "win": 0.0517,
-    "top2": 0.1897,
-    "top4": 0.5517,
-    "top4_ci": [
-     0.4245,
-     0.6725
-    ],
-    "d_avg": 0.0,
-    "d_avg_ci": [
-     -0.699,
-     0.699
-    ],
-    "d_top4": 0.0,
-    "d_win": 0.0,
-    "shrunk_avg": 4.431,
-    "score": -0.0,
-    "d_avg_pess": 0.0,
-    "impact": 0.0,
-    "z": 0.0,
-    "p": 1.0,
-    "significant": false
-   }
-  ],
-  "unites_flex": [],
-  "traits_flex": []
- },
+ "tables": {},
  "meta": {
-  "games": 58,
-  "share_of_meta": 0.005535935859501765,
-  "avg_place": 4.431,
-  "win": 0.0517,
-  "top4": 0.5517,
+  "games": 5,
+  "share_of_meta": 0.0035790980672870437,
+  "avg_place": 3.2,
+  "win": 0.2,
+  "top4": 0.8,
   "top4_ci": [
-   0.4245,
-   0.6725
-  ],
-  "prior_games": 30
- }
+   0.3755,
+   0.9638
+  ]
+ },
+ "error": "echantillon insuffisant (5 parties)"
 }
