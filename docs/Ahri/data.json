@@ -5,17 +5,375 @@
  "set": "18-pbe",
  "set_label": "Set 18 - Enchanted Wilds (PBE)",
  "warnings": [],
- "tables": {},
- "meta": {
-  "games": 38,
-  "share_of_meta": 0.02720114531138153,
-  "avg_place": 3.158,
-  "win": 0.2632,
-  "top4": 0.7368,
-  "top4_ci": [
-   0.5799,
-   0.8503
+ "tables": {
+  "builds": [],
+  "builds_partiels": [],
+  "item_lift": [
+   {
+    "key": [
+     "DA_JeweledGauntlet"
+    ],
+    "label": "Jeweled Gauntlet",
+    "n": 56,
+    "share": 0.6222222222222222,
+    "avg_place": 3.161,
+    "sd": 1.82,
+    "win": 0.2143,
+    "top2": 0.4107,
+    "top4": 0.7321,
+    "top4_ci": [
+     0.6041,
+     0.8304
+    ],
+    "d_avg": 0.072,
+    "d_avg_ci": [
+     -0.528,
+     0.672
+    ],
+    "d_top4": -0.0345,
+    "d_win": -0.0079,
+    "shrunk_avg": 3.136,
+    "score": 0.047,
+    "d_avg_pess": 0.0,
+    "impact": -0.0291,
+    "z": 0.23,
+    "p": 0.81444,
+    "significant": false
+   }
+  ],
+  "paires": [],
+  "items_craftable": [
+   {
+    "key": [
+     "DA_JeweledGauntlet-1"
+    ],
+    "label": "Jeweled Gauntlet",
+    "n": 56,
+    "share": 0.6222222222222222,
+    "avg_place": 3.161,
+    "sd": 1.82,
+    "win": 0.2143,
+    "top2": 0.4107,
+    "top4": 0.7321,
+    "top4_ci": [
+     0.6041,
+     0.8304
+    ],
+    "d_avg": 0.072,
+    "d_avg_ci": [
+     -0.528,
+     0.672
+    ],
+    "d_top4": -0.0345,
+    "d_win": -0.0079,
+    "shrunk_avg": 3.136,
+    "score": 0.047,
+    "d_avg_pess": 0.0,
+    "impact": -0.0291,
+    "z": 0.23,
+    "p": 0.81444,
+    "significant": false
+   }
+  ],
+  "items_radiant": [],
+  "items_artifact": [],
+  "items_emblem": [],
+  "etoiles": [
+   {
+    "key": [
+     "DA_18_Ahri 2*"
+    ],
+    "label": "Ahri 2*",
+    "n": 92,
+    "share": 1.0222222222222221,
+    "avg_place": 3.12,
+    "sd": 1.768,
+    "win": 0.2174,
+    "top2": 0.4239,
+    "top4": 0.7609,
+    "top4_ci": [
+     0.6644,
+     0.8364
+    ],
+    "d_avg": 0.031,
+    "d_avg_ci": [
+     -0.482,
+     0.544
+    ],
+    "d_top4": -0.0058,
+    "d_win": -0.0048,
+    "shrunk_avg": 3.112,
+    "score": 0.023,
+    "d_avg_pess": 0.0,
+    "impact": -0.0236,
+    "z": 0.12,
+    "p": 0.90667,
+    "significant": false
+   }
+  ],
+  "unites_flex": [
+   {
+    "key": [
+     "DA_KSante19"
+    ],
+    "label": "K Sante",
+    "n": 45,
+    "share": 0.5,
+    "avg_place": 2.978,
+    "sd": 1.868,
+    "win": 0.2889,
+    "top2": 0.4889,
+    "top4": 0.7778,
+    "top4_ci": [
+     0.6373,
+     0.8746
+    ],
+    "d_avg": -0.111,
+    "d_avg_ci": [
+     -0.767,
+     0.545
+    ],
+    "d_top4": 0.0111,
+    "d_win": 0.0667,
+    "shrunk_avg": 3.022,
+    "score": -0.067,
+    "d_avg_pess": 0.0,
+    "impact": 0.0333,
+    "z": -0.33,
+    "p": 0.73988,
+    "significant": false
+   },
+   {
+    "key": [
+     "DA_Leona19"
+    ],
+    "label": "Leona",
+    "n": 73,
+    "share": 0.8111111111111111,
+    "avg_place": 3.041,
+    "sd": 1.801,
+    "win": 0.2466,
+    "top2": 0.4521,
+    "top4": 0.7671,
+    "top4_ci": [
+     0.6583,
+     0.8492
+    ],
+    "d_avg": -0.048,
+    "d_avg_ci": [
+     -0.598,
+     0.503
+    ],
+    "d_top4": 0.0005,
+    "d_win": 0.0244,
+    "shrunk_avg": 3.055,
+    "score": -0.034,
+    "d_avg_pess": 0.0,
+    "impact": 0.0275,
+    "z": -0.17,
+    "p": 0.86492,
+    "significant": false
+   },
+   {
+    "key": [
+     "DA_Garen19"
+    ],
+    "label": "Garen",
+    "n": 55,
+    "share": 0.6111111111111112,
+    "avg_place": 3.091,
+    "sd": 1.792,
+    "win": 0.2364,
+    "top2": 0.4182,
+    "top4": 0.7818,
+    "top4_ci": [
+     0.6563,
+     0.8705
+    ],
+    "d_avg": 0.002,
+    "d_avg_ci": [
+     -0.595,
+     0.599
+    ],
+    "d_top4": 0.0152,
+    "d_win": 0.0141,
+    "shrunk_avg": 3.09,
+    "score": 0.001,
+    "d_avg_pess": 0.0,
+    "impact": -0.0008,
+    "z": 0.01,
+    "p": 0.99471,
+    "significant": false
+   }
+  ],
+  "traits_flex": [
+   {
+    "key": [
+     "DA_KDA19_1"
+    ],
+    "label": "K D A",
+    "n": 45,
+    "share": 0.5,
+    "avg_place": 3.044,
+    "sd": 1.837,
+    "win": 0.2667,
+    "top2": 0.4444,
+    "top4": 0.7778,
+    "top4_ci": [
+     0.6373,
+     0.8746
+    ],
+    "d_avg": -0.044,
+    "d_avg_ci": [
+     -0.693,
+     0.604
+    ],
+    "d_top4": 0.0111,
+    "d_win": 0.0444,
+    "shrunk_avg": 3.062,
+    "score": -0.027,
+    "d_avg_pess": 0.0,
+    "impact": 0.0133,
+    "z": -0.13,
+    "p": 0.89316,
+    "significant": false
+   },
+   {
+    "key": [
+     "DA_Heartsteel19_1"
+    ],
+    "label": "Heartsteel",
+    "n": 43,
+    "share": 0.4777777777777778,
+    "avg_place": 3.07,
+    "sd": 2.05,
+    "win": 0.3023,
+    "top2": 0.5116,
+    "top4": 0.7442,
+    "top4_ci": [
+     0.5976,
+     0.8507
+    ],
+    "d_avg": -0.019,
+    "d_avg_ci": [
+     -0.732,
+     0.694
+    ],
+    "d_top4": -0.0225,
+    "d_win": 0.0801,
+    "shrunk_avg": 3.078,
+    "score": -0.011,
+    "d_avg_pess": 0.0,
+    "impact": 0.0054,
+    "z": -0.05,
+    "p": 0.95807,
+    "significant": false
+   },
+   {
+    "key": [
+     "DA_Garen19_UniqueTrait_1"
+    ],
+    "label": "Garen Unique Trait",
+    "n": 54,
+    "share": 0.6,
+    "avg_place": 3.093,
+    "sd": 1.808,
+    "win": 0.2407,
+    "top2": 0.4259,
+    "top4": 0.7778,
+    "top4_ci": [
+     0.6506,
+     0.868
+    ],
+    "d_avg": 0.004,
+    "d_avg_ci": [
+     -0.6,
+     0.608
+    ],
+    "d_top4": 0.0111,
+    "d_win": 0.0185,
+    "shrunk_avg": 3.091,
+    "score": 0.002,
+    "d_avg_pess": 0.0,
+    "impact": -0.0014,
+    "z": 0.01,
+    "p": 0.99041,
+    "significant": false
+   },
+   {
+    "key": [
+     "DA_Choreographer19_1"
+    ],
+    "label": "Choreographer",
+    "n": 40,
+    "share": 0.4444444444444444,
+    "avg_place": 3.1,
+    "sd": 1.758,
+    "win": 0.225,
+    "top2": 0.425,
+    "top4": 0.775,
+    "top4_ci": [
+     0.625,
+     0.8768
+    ],
+    "d_avg": 0.011,
+    "d_avg_ci": [
+     -0.644,
+     0.666
+    ],
+    "d_top4": 0.0083,
+    "d_win": 0.0028,
+    "shrunk_avg": 3.095,
+    "score": 0.006,
+    "d_avg_pess": 0.0,
+    "impact": -0.0028,
+    "z": 0.03,
+    "p": 0.97348,
+    "significant": false
+   },
+   {
+    "key": [
+     "DA_Bodyguard19_1"
+    ],
+    "label": "Bodyguard",
+    "n": 62,
+    "share": 0.6888888888888889,
+    "avg_place": 3.194,
+    "sd": 1.874,
+    "win": 0.2419,
+    "top2": 0.4194,
+    "top4": 0.7419,
+    "top4_ci": [
+     0.6212,
+     0.8345
+    ],
+    "d_avg": 0.105,
+    "d_avg_ci": [
+     -0.487,
+     0.696
+    ],
+    "d_top4": -0.0247,
+    "d_win": 0.0197,
+    "shrunk_avg": 3.159,
+    "score": 0.071,
+    "d_avg_pess": 0.0,
+    "impact": -0.0486,
+    "z": 0.35,
+    "p": 0.72879,
+    "significant": false
+   }
   ]
  },
- "error": "echantillon insuffisant (38 parties)"
+ "meta": {
+  "games": 90,
+  "share_of_meta": 0.03258508327299059,
+  "avg_place": 3.089,
+  "win": 0.2222,
+  "top4": 0.7667,
+  "top4_ci": [
+   0.6695,
+   0.842
+  ],
+  "prior_games": 30
+ }
 }
