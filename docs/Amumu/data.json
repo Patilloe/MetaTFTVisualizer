@@ -5,17 +5,61 @@
  "set": "18-pbe",
  "set_label": "Set 18 - Enchanted Wilds (PBE)",
  "warnings": [],
- "tables": {},
- "meta": {
-  "games": 34,
-  "share_of_meta": 0.008684546615581098,
-  "avg_place": 3.882,
-  "win": 0.1176,
-  "top4": 0.6176,
-  "top4_ci": [
-   0.4504,
-   0.761
-  ]
+ "tables": {
+  "builds": [],
+  "builds_partiels": [],
+  "item_lift": [],
+  "paires": [],
+  "items_craftable": [],
+  "items_artifact": [],
+  "items_emblem": [],
+  "items_radiant": [],
+  "etoiles": [
+   {
+    "key": [
+     "DA_Amumu18 2*"
+    ],
+    "label": "Amumu18 2*",
+    "n": 45,
+    "share": 1.0227272727272727,
+    "avg_place": 3.533,
+    "sd": 1.904,
+    "win": 0.2,
+    "top2": 0.3556,
+    "top4": 0.6889,
+    "top4_ci": [
+     0.5433,
+     0.8047
+    ],
+    "d_avg": -0.058,
+    "d_avg_ci": [
+     -0.845,
+     0.73
+    ],
+    "d_top4": 0.0071,
+    "d_win": 0.0182,
+    "shrunk_avg": 3.556,
+    "score": -0.035,
+    "d_avg_pess": 0.0,
+    "impact": 0.0353,
+    "z": -0.14,
+    "p": 0.88608,
+    "significant": false
+   }
+  ],
+  "unites_flex": [],
+  "traits_flex": []
  },
- "error": "echantillon insuffisant (34 parties)"
+ "meta": {
+  "games": 44,
+  "share_of_meta": 0.00896312894683235,
+  "avg_place": 3.591,
+  "win": 0.1818,
+  "top4": 0.6818,
+  "top4_ci": [
+   0.5344,
+   0.8
+  ],
+  "prior_games": 30
+ }
 }

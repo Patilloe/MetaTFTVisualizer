@@ -1,8 +1,129 @@
 {
  "name": "Nidalee A P",
  "champ": "DA_Nidalee18_AP",
+ "unit": "DA_Nidalee19",
  "set": "18-pbe",
  "set_label": "Set 18 - Enchanted Wilds (PBE)",
- "tables": {},
- "error": "Expecting value: line 1 column 1 (char 0)"
+ "warnings": [],
+ "tables": {
+  "builds": [],
+  "builds_partiels": [],
+  "item_lift": [],
+  "paires": [],
+  "items_craftable": [],
+  "items_emblem": [],
+  "items_artifact": [],
+  "items_radiant": [],
+  "etoiles": [
+   {
+    "key": [
+     "DA_Nidalee18_AP 2*"
+    ],
+    "label": "Nidalee A P 2*",
+    "n": 76,
+    "share": 1.027027027027027,
+    "avg_place": 2.224,
+    "sd": 1.373,
+    "win": 0.3816,
+    "top2": 0.6579,
+    "top4": 0.9342,
+    "top4_ci": [
+     0.8551,
+     0.9716
+    ],
+    "d_avg": 0.034,
+    "d_avg_ci": [
+     -0.402,
+     0.471
+    ],
+    "d_top4": -0.0117,
+    "d_win": -0.0103,
+    "shrunk_avg": 2.214,
+    "score": 0.025,
+    "d_avg_pess": 0.0,
+    "impact": -0.0254,
+    "z": 0.16,
+    "p": 0.8768,
+    "significant": false
+   }
+  ],
+  "unites_flex": [
+   {
+    "key": [
+     "DA_Garen19"
+    ],
+    "label": "Garen",
+    "n": 54,
+    "share": 0.7297297297297297,
+    "avg_place": 2.13,
+    "sd": 1.106,
+    "win": 0.3519,
+    "top2": 0.6852,
+    "top4": 0.963,
+    "top4_ci": [
+     0.8746,
+     0.9898
+    ],
+    "d_avg": -0.06,
+    "d_avg_ci": [
+     -0.486,
+     0.367
+    ],
+    "d_top4": 0.017,
+    "d_win": -0.04,
+    "shrunk_avg": 2.151,
+    "score": -0.038,
+    "d_avg_pess": 0.0,
+    "impact": 0.0279,
+    "z": -0.27,
+    "p": 0.78438,
+    "significant": false
+   }
+  ],
+  "traits_flex": [
+   {
+    "key": [
+     "DA_Garen19_UniqueTrait_1"
+    ],
+    "label": "Garen Unique Trait",
+    "n": 52,
+    "share": 0.7027027027027027,
+    "avg_place": 2.135,
+    "sd": 1.127,
+    "win": 0.3654,
+    "top2": 0.6731,
+    "top4": 0.9615,
+    "top4_ci": [
+     0.8702,
+     0.9894
+    ],
+    "d_avg": -0.055,
+    "d_avg_ci": [
+     -0.489,
+     0.38
+    ],
+    "d_top4": 0.0156,
+    "d_win": -0.0265,
+    "shrunk_avg": 2.155,
+    "score": -0.035,
+    "d_avg_pess": 0.0,
+    "impact": 0.0243,
+    "z": -0.25,
+    "p": 0.80555,
+    "significant": false
+   }
+  ]
+ },
+ "meta": {
+  "games": 74,
+  "share_of_meta": 0.015074353228763496,
+  "avg_place": 2.189,
+  "win": 0.3919,
+  "top4": 0.9459,
+  "top4_ci": [
+   0.8691,
+   0.9788
+  ],
+  "prior_games": 30
+ }
 }
