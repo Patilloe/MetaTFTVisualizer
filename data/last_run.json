@@ -1,16 +1,37 @@
 {
- "generated_at": "2026-12-20T11:37:41Z",
+ "generated_at": "2026-12-21T14:12:07Z",
  "meta": {
   "set_label": "",
   "site_dir": "site"
  },
  "comps": {
+  "Aphelios": {
+   "champ": "DA_18_Aphelios",
+   "games": 107,
+   "avg_place": 1.944,
+   "top4": 0.9813,
+   "win": 0.3832
+  },
+  "Nidalee A P": {
+   "champ": "DA_Nidalee18_AP",
+   "games": 74,
+   "avg_place": 2.189,
+   "top4": 0.9459,
+   "win": 0.3919
+  },
   "Ahri": {
    "champ": "DA_18_Ahri",
-   "games": 137,
-   "avg_place": 3.117,
-   "top4": 0.7737,
-   "win": 0.2263
+   "games": 184,
+   "avg_place": 3.054,
+   "top4": 0.7826,
+   "win": 0.2228
+  },
+  "Amumu": {
+   "champ": "DA_Amumu18",
+   "games": 44,
+   "avg_place": 3.591,
+   "top4": 0.6818,
+   "win": 0.1818
   }
  }
 }
