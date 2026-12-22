@@ -5,17 +5,61 @@
  "set": "18-pbe",
  "set_label": "Set 18 - Enchanted Wilds (PBE)",
  "warnings": [],
- "tables": {},
- "meta": {
-  "games": 36,
-  "share_of_meta": 0.007333469138317376,
-  "avg_place": 4.972,
-  "win": 0.0278,
-  "top4": 0.4444,
-  "top4_ci": [
-   0.2954,
-   0.6042
-  ]
+ "tables": {
+  "builds": [],
+  "builds_partiels": [],
+  "item_lift": [],
+  "paires": [],
+  "items_emblem": [],
+  "items_artifact": [],
+  "items_craftable": [],
+  "items_radiant": [],
+  "etoiles": [
+   {
+    "key": [
+     "DA_18_Ezreal 2*"
+    ],
+    "label": "Ezreal 2*",
+    "n": 42,
+    "share": 1.024390243902439,
+    "avg_place": 4.952,
+    "sd": 2.047,
+    "win": 0.0238,
+    "top2": 0.119,
+    "top4": 0.4524,
+    "top4_ci": [
+     0.3122,
+     0.6005
+    ],
+    "d_avg": -0.048,
+    "d_avg_ci": [
+     -0.929,
+     0.833
+    ],
+    "d_top4": 0.0134,
+    "d_win": -0.0006,
+    "shrunk_avg": 4.972,
+    "score": -0.028,
+    "d_avg_pess": 0.0,
+    "impact": 0.0285,
+    "z": -0.11,
+    "p": 0.91563,
+    "significant": false
+   }
+  ],
+  "unites_flex": [],
+  "traits_flex": []
  },
- "error": "echantillon insuffisant (36 parties)"
+ "meta": {
+  "games": 41,
+  "share_of_meta": 0.00740072202166065,
+  "avg_place": 5.0,
+  "win": 0.0244,
+  "top4": 0.439,
+  "top4_ci": [
+   0.2989,
+   0.5896
+  ],
+  "prior_games": 30
+ }
 }
