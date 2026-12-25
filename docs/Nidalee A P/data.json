@@ -8,73 +8,9 @@
  "tables": {
   "builds": [],
   "builds_partiels": [],
-  "item_lift": [
-   {
-    "key": [
-     "DA_JeweledGauntlet"
-    ],
-    "label": "Jeweled Gauntlet",
-    "n": 41,
-    "share": 0.5,
-    "avg_place": 2.22,
-    "sd": 1.22,
-    "win": 0.3659,
-    "top2": 0.6098,
-    "top4": 0.9512,
-    "top4_ci": [
-     0.8386,
-     0.9865
-    ],
-    "d_avg": 0.037,
-    "d_avg_ci": [
-     -0.426,
-     0.499
-    ],
-    "d_top4": -0.0122,
-    "d_win": 0.0,
-    "shrunk_avg": 2.204,
-    "score": 0.021,
-    "d_avg_pess": 0.0,
-    "impact": -0.0106,
-    "z": 0.16,
-    "p": 0.87678,
-    "significant": false
-   }
-  ],
+  "item_lift": [],
   "paires": [],
-  "items_craftable": [
-   {
-    "key": [
-     "DA_JeweledGauntlet-1"
-    ],
-    "label": "Jeweled Gauntlet",
-    "n": 40,
-    "share": 0.4878048780487805,
-    "avg_place": 2.2,
-    "sd": 1.229,
-    "win": 0.375,
-    "top2": 0.625,
-    "top4": 0.95,
-    "top4_ci": [
-     0.835,
-     0.9862
-    ],
-    "d_avg": 0.017,
-    "d_avg_ci": [
-     -0.451,
-     0.486
-    ],
-    "d_top4": -0.0134,
-    "d_win": 0.0091,
-    "shrunk_avg": 2.193,
-    "score": 0.01,
-    "d_avg_pess": 0.0,
-    "impact": -0.0048,
-    "z": 0.07,
-    "p": 0.94305,
-    "significant": false
-   }
-  ],
+  "items_craftable": [],
   "items_emblem": [],
   "items_artifact": [],
   "items_radiant": [],
@@ -84,30 +20,30 @@
      "DA_Nidalee18_AP 2*"
     ],
     "label": "Nidalee A P 2*",
-    "n": 84,
-    "share": 1.024390243902439,
-    "avg_place": 2.179,
-    "sd": 1.255,
-    "win": 0.369,
-    "top2": 0.631,
-    "top4": 0.9643,
+    "n": 88,
+    "share": 1.0476190476190477,
+    "avg_place": 2.091,
+    "sd": 1.24,
+    "win": 0.3977,
+    "top2": 0.6818,
+    "top4": 0.9659,
     "top4_ci": [
-     0.9002,
-     0.9878
+     0.9045,
+     0.9883
     ],
     "d_avg": -0.004,
     "d_avg_ci": [
-     -0.387,
-     0.378
+     -0.378,
+     0.369
     ],
-    "d_top4": 0.0009,
-    "d_win": 0.0032,
-    "shrunk_avg": 2.18,
+    "d_top4": 0.0016,
+    "d_win": -0.007,
+    "shrunk_avg": 2.092,
     "score": -0.003,
     "d_avg_pess": 0.0,
-    "impact": 0.0033,
+    "impact": 0.0034,
     "z": -0.02,
-    "p": 0.9822,
+    "p": 0.98189,
     "significant": false
    }
   ],
@@ -117,30 +53,30 @@
      "DA_Garen19"
     ],
     "label": "Garen",
-    "n": 60,
-    "share": 0.7317073170731707,
-    "avg_place": 2.05,
-    "sd": 1.007,
-    "win": 0.3667,
-    "top2": 0.6833,
-    "top4": 0.9833,
+    "n": 62,
+    "share": 0.7380952380952381,
+    "avg_place": 1.984,
+    "sd": 1.008,
+    "win": 0.4032,
+    "top2": 0.7097,
+    "top4": 0.9839,
     "top4_ci": [
-     0.9114,
+     0.9141,
      0.9971
     ],
-    "d_avg": -0.133,
+    "d_avg": -0.111,
     "d_avg_ci": [
-     -0.506,
-     0.24
+     -0.479,
+     0.257
     ],
-    "d_top4": 0.0199,
-    "d_win": 0.0008,
-    "shrunk_avg": 2.094,
-    "score": -0.089,
+    "d_top4": 0.0196,
+    "d_win": -0.0015,
+    "shrunk_avg": 2.02,
+    "score": -0.075,
     "d_avg_pess": 0.0,
-    "impact": 0.0648,
-    "z": -0.7,
-    "p": 0.48522,
+    "impact": 0.0554,
+    "z": -0.59,
+    "p": 0.55317,
     "significant": false
    }
   ],
@@ -150,43 +86,43 @@
      "DA_Garen19_UniqueTrait_1"
     ],
     "label": "Garen Unique Trait",
-    "n": 58,
-    "share": 0.7073170731707317,
-    "avg_place": 2.052,
-    "sd": 1.024,
-    "win": 0.3793,
-    "top2": 0.6724,
-    "top4": 0.9828,
+    "n": 60,
+    "share": 0.7142857142857143,
+    "avg_place": 1.983,
+    "sd": 1.025,
+    "win": 0.4167,
+    "top2": 0.7,
+    "top4": 0.9833,
     "top4_ci": [
-     0.9086,
-     0.997
+     0.9114,
+     0.9971
     ],
-    "d_avg": -0.131,
+    "d_avg": -0.112,
     "d_avg_ci": [
-     -0.511,
-     0.248
+     -0.486,
+     0.262
     ],
-    "d_top4": 0.0193,
-    "d_win": 0.0135,
-    "shrunk_avg": 2.096,
-    "score": -0.086,
+    "d_top4": 0.019,
+    "d_win": 0.0119,
+    "shrunk_avg": 2.021,
+    "score": -0.075,
     "d_avg_pess": 0.0,
-    "impact": 0.0612,
-    "z": -0.68,
-    "p": 0.49784,
+    "impact": 0.0533,
+    "z": -0.59,
+    "p": 0.5574,
     "significant": false
    }
   ]
  },
  "meta": {
-  "games": 82,
-  "share_of_meta": 0.016006246340035137,
-  "avg_place": 2.183,
-  "win": 0.3659,
-  "top4": 0.9634,
+  "games": 84,
+  "share_of_meta": 0.017149857084524295,
+  "avg_place": 2.095,
+  "win": 0.4048,
+  "top4": 0.9643,
   "top4_ci": [
-   0.8979,
-   0.9875
+   0.9002,
+   0.9878
   ],
   "prior_games": 30
  }
