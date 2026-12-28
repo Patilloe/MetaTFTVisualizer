@@ -18,109 +18,45 @@
      "DA_Nidalee18_AP 2*"
     ],
     "label": "Nidalee A P 2*",
-    "n": 72,
-    "share": 1.0746268656716418,
-    "avg_place": 1.875,
-    "sd": 0.971,
-    "win": 0.4583,
-    "top2": 0.7361,
-    "top4": 0.9861,
+    "n": 60,
+    "share": 1.0909090909090908,
+    "avg_place": 1.867,
+    "sd": 0.957,
+    "win": 0.45,
+    "top2": 0.75,
+    "top4": 0.9833,
     "top4_ci": [
-     0.9254,
-     0.9975
+     0.9114,
+     0.9971
     ],
-    "d_avg": 0.009,
+    "d_avg": 0.012,
     "d_avg_ci": [
-     -0.317,
-     0.336
+     -0.342,
+     0.367
     ],
-    "d_top4": 0.001,
-    "d_win": -0.0193,
-    "shrunk_avg": 1.872,
-    "score": 0.007,
+    "d_top4": 0.0015,
+    "d_win": -0.0227,
+    "shrunk_avg": 1.863,
+    "score": 0.008,
     "d_avg_pess": 0.0,
-    "impact": -0.0071,
-    "z": 0.06,
-    "p": 0.95534,
+    "impact": -0.0088,
+    "z": 0.07,
+    "p": 0.94658,
     "significant": false
    }
   ],
-  "unites_flex": [
-   {
-    "key": [
-     "DA_Garen19"
-    ],
-    "label": "Garen",
-    "n": 42,
-    "share": 0.6268656716417911,
-    "avg_place": 1.833,
-    "sd": 0.974,
-    "win": 0.4762,
-    "top2": 0.7619,
-    "top4": 0.9762,
-    "top4_ci": [
-     0.8768,
-     0.9958
-    ],
-    "d_avg": -0.032,
-    "d_avg_ci": [
-     -0.411,
-     0.346
-    ],
-    "d_top4": -0.0089,
-    "d_win": -0.0014,
-    "shrunk_avg": 1.847,
-    "score": -0.019,
-    "d_avg_pess": 0.0,
-    "impact": 0.0118,
-    "z": -0.17,
-    "p": 0.86691,
-    "significant": false
-   }
-  ],
-  "traits_flex": [
-   {
-    "key": [
-     "DA_Garen19_UniqueTrait_1"
-    ],
-    "label": "Garen Unique Trait",
-    "n": 42,
-    "share": 0.6268656716417911,
-    "avg_place": 1.833,
-    "sd": 0.974,
-    "win": 0.4762,
-    "top2": 0.7619,
-    "top4": 0.9762,
-    "top4_ci": [
-     0.8768,
-     0.9958
-    ],
-    "d_avg": -0.032,
-    "d_avg_ci": [
-     -0.411,
-     0.346
-    ],
-    "d_top4": -0.0089,
-    "d_win": -0.0014,
-    "shrunk_avg": 1.847,
-    "score": -0.019,
-    "d_avg_pess": 0.0,
-    "impact": 0.0118,
-    "z": -0.17,
-    "p": 0.86691,
-    "significant": false
-   }
-  ]
+  "unites_flex": [],
+  "traits_flex": []
  },
  "meta": {
-  "games": 67,
-  "share_of_meta": 0.017201540436456997,
-  "avg_place": 1.866,
-  "win": 0.4776,
-  "top4": 0.9851,
+  "games": 55,
+  "share_of_meta": 0.01778783958602846,
+  "avg_place": 1.855,
+  "win": 0.4727,
+  "top4": 0.9818,
   "top4_ci": [
-   0.9202,
-   0.9974
+   0.9039,
+   0.9968
   ],
   "prior_games": 30
  }
