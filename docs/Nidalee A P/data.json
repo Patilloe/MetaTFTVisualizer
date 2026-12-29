@@ -11,6 +11,7 @@
   "item_lift": [],
   "paires": [],
   "items_craftable": [],
+  "items_artifact": [],
   "items_emblem": [],
   "etoiles": [
    {
@@ -19,29 +20,29 @@
     ],
     "label": "Nidalee A P 2*",
     "n": 60,
-    "share": 1.0909090909090908,
-    "avg_place": 1.867,
-    "sd": 0.957,
+    "share": 1.0714285714285714,
+    "avg_place": 1.933,
+    "sd": 1.109,
     "win": 0.45,
     "top2": 0.75,
-    "top4": 0.9833,
+    "top4": 0.9667,
     "top4_ci": [
-     0.9114,
-     0.9971
+     0.8864,
+     0.9908
     ],
-    "d_avg": 0.012,
+    "d_avg": 0.023,
     "d_avg_ci": [
-     -0.342,
-     0.367
+     -0.387,
+     0.432
     ],
-    "d_top4": 0.0015,
-    "d_win": -0.0227,
-    "shrunk_avg": 1.863,
-    "score": 0.008,
+    "d_top4": 0.0024,
+    "d_win": -0.0321,
+    "shrunk_avg": 1.926,
+    "score": 0.015,
     "d_avg_pess": 0.0,
-    "impact": -0.0088,
-    "z": 0.07,
-    "p": 0.94658,
+    "impact": -0.0162,
+    "z": 0.11,
+    "p": 0.91375,
     "significant": false
    }
   ],
@@ -49,14 +50,14 @@
   "traits_flex": []
  },
  "meta": {
-  "games": 55,
-  "share_of_meta": 0.01778783958602846,
-  "avg_place": 1.855,
-  "win": 0.4727,
-  "top4": 0.9818,
+  "games": 56,
+  "share_of_meta": 0.01718318502608162,
+  "avg_place": 1.911,
+  "win": 0.4821,
+  "top4": 0.9643,
   "top4_ci": [
-   0.9039,
-   0.9968
+   0.8788,
+   0.9902
   ],
   "prior_games": 30
  }
